@@ -1,0 +1,49 @@
+import java.util.*;
+public class mi {
+public static void main(String[]args) {
+	Scanner me = new Scanner(System.in);
+	Random Secret= new Random();
+	System.out.println();
+int num;	
+System.out.println("    Numbers        ");
+System.out.println();
+System.out.println("1        2       3");
+System.out.println("4        5       6");
+System.out.println("7        8       9");
+System.out.println("10       11      12");
+System.out.println("13       14      15");
+System.out.println();
+
+	
+	int sceretNum=Secret.nextInt(15);
+	do {
+	
+	
+		
+
+		System.out.println("Guess the number");
+		 num=me.nextInt();
+			
+			
+	if  (num > sceretNum) {
+	System.out.println("-----------LOWERRRRRR-------------");
+	System.out.println();
+	} else if (num < sceretNum) {
+	System.out.println("------------HIGHER----------------");
+	System.out.println();
+	
+}else {
+		System.out.println("Yeyy you are right!");
+		
+		
+	}	
+	} while(num != sceretNum);
+	me.close();
+	
+	
+	
+}		
+			
+	
+}
+
